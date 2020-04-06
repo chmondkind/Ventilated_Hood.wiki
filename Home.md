@@ -7,7 +7,7 @@
 ![](https://github.com/chmondkind/Ventilated_Hood/blob/Version-02/Ventilated_hood-unit_breakdown.png?raw=true)
 
 
-# They need adequate personal protection equipment - not just what is available
+**They need adequate personal protection equipment - not just what is available**
 
 **It is not intended for patients.**
 
