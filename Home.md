@@ -13,4 +13,4 @@
 
 There are commercial devices on the market, but availability is an issue.
 
-This device provides the user with clean, filtered air for weeks (estimated) before the main filter(s) have to be replaced.
+This device provides the user with clean, filtered air for **weeks** (estimated) before the main filter(s) have to be replaced.
