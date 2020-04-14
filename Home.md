@@ -1,4 +1,5 @@
 ### open.PAPR
+a Powered Air Purifying Respirator device
 
 ## what?
 
