@@ -5,3 +5,20 @@
 ### Regulation
 
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
+
+[US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
+
+### Papers about PAPR use in clinical settings
+
+
+**SARS-COV-2 related**
+
+[Emergency cesarean section on severe acute respiratory syndrome coronavirus 2 (SARS- CoV-2) confirmed patient](https://www.ncbi.nlm.nih.gov/research/coronavirus/publication/32229802)
+
+**SARS related**
+[Early containment of severe acute respiratory syndrome (SARS); experience from Bamrasnaradura Institute, Thailand](https://reference.medscape.com/medline/abstract/15560695)
+
+
+
+**General**
+[Sterile field contamination from powered air-purifying respirators (PAPRs) versus contamination from surgical masks](https://reference.medscape.com/medline/abstract/31519477)
