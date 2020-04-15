@@ -2,6 +2,8 @@
 
 [bidirectional volumetric flow sensor (AndreasIBZ)](https://github.com/AndreasIBZ/bidir_flowsensor)
 
+[German: Uni Siegen - Volumenströme](https://www.mb.uni-siegen.de/lfst/lehre/dokumente/labor-volumenstrom.pdf)
+
 ### Regulation
 
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
