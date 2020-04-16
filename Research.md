@@ -38,3 +38,5 @@
 [German: Bundesanstalt für Arbeitsschutz und Arbeitsmedizin](https://www.baua.de/DE/Angebote/Aktuelles/Meldungen/2020/2020-04-09-Partikelfilter.html)
 
 [German: Robert Koch Institut:Ressourcenschonender Einsatz von Mund-Nasen-Schutz (MNS) und FFP-Masken](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Ressourcen_schonen_Masken.pdf)
+
+[Low-Cost Open Source Ventilator or PAPR (inspiration only!)](https://github.com/jcl5m1/ventilator)
