@@ -29,6 +29,8 @@
 
 [German: Bundesanstalt für Arbeitsschutz und Arbeitsmedizin](https://www.baua.de/DE/Angebote/Aktuelles/Meldungen/2020/2020-04-09-Partikelfilter.html)
 
+[German: Robert Koch Institut:Ressourcenschonender Einsatz von Mund-Nasen-Schutz (MNS) und FFP-Masken](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Ressourcen_schonen_Masken.pdf)
+
 [Risk of self-contamination during doffing of personal protective equipment.](https://reference.medscape.com/medline/abstract/30029796)
 
 [A pilot study of minimum operational flow for loose-fitting powered air-purifying respirators used in healthcare cleaning services.](https://reference.medscape.com/medline/abstract/31081727)
