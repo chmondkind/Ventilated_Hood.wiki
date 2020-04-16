@@ -8,6 +8,8 @@
 
 [CFR Title 42 Part 84](https://ecfr.io/Title-42/pt42.1.84)
 
+[German (Austria): Chapter A.3.3.2 OENORM EN 529:2006 Anhang-A](https://www.austrian-standards.at/fileadmin/user/bilder/content-ueber-normen/OENORM_EN_529_2006_Anhang-A.pdf)
+
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
 
 [US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
