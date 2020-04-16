@@ -4,7 +4,16 @@
 
 [German: Uni Siegen - Volumenströme](https://www.mb.uni-siegen.de/lfst/lehre/dokumente/labor-volumenstrom.pdf)
 
-### Regulation
+### Regulators
+
+[US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
+
+[The Use and Effectiveness of Powered Air Purifying Respirators in Health Care: Workshop Summary ](https://www.ncbi.nlm.nih.gov/books/NBK294215/pdf/Bookshelf_NBK294215.pdf)
+
+[German: Bundesanstalt für Arbeitsschutz und Arbeitsmedizin](https://www.baua.de/DE/Angebote/Aktuelles/Meldungen/2020/2020-04-09-Partikelfilter.html)
+
+[German: Robert Koch Institut:Ressourcenschonender Einsatz von Mund-Nasen-Schutz (MNS) und FFP-Masken](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Ressourcen_schonen_Masken.pdf)
+
 
 [**CDC/NIOSH/NPPTL Approved Respirator Standards**](https://www.cdc.gov/niosh/npptl/respstandards/papr.html)
 
@@ -14,7 +23,6 @@
 
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
 
-[US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
 
 ### Papers about PAPR use in clinical settings
 
@@ -28,7 +36,6 @@
 [Early containment of severe acute respiratory syndrome (SARS); experience from Bamrasnaradura Institute, Thailand](https://reference.medscape.com/medline/abstract/15560695)
 
 
-
 **General**
 
 [Risk of self-contamination during doffing of personal protective equipment.](https://reference.medscape.com/medline/abstract/30029796)
@@ -37,9 +44,7 @@
 
 [Sterile field contamination from powered air-purifying respirators (PAPRs) versus contamination from surgical masks](https://reference.medscape.com/medline/abstract/31519477)
 
-[German: Bundesanstalt für Arbeitsschutz und Arbeitsmedizin](https://www.baua.de/DE/Angebote/Aktuelles/Meldungen/2020/2020-04-09-Partikelfilter.html)
 
-[German: Robert Koch Institut:Ressourcenschonender Einsatz von Mund-Nasen-Schutz (MNS) und FFP-Masken](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Ressourcen_schonen_Masken.pdf)
 
 [Low-Cost Open Source Ventilator or PAPR (inspiration only!)](https://github.com/jcl5m1/ventilator)
 
