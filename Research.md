@@ -45,4 +45,4 @@
 
 ### Design ideas
 
-[Adafruit Space-X helmet](https://www.thingiverse.com/thing:3821203)
+[Space X Helmet](https://www.thingiverse.com/thing:3471482/files)
