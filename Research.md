@@ -4,6 +4,8 @@
 
 [German: Uni Siegen - Volumenströme](https://www.mb.uni-siegen.de/lfst/lehre/dokumente/labor-volumenstrom.pdf)
 
+[German: Kalibrieren/Qualifizieren/Validieren](http://www.carl-engler-schule.de/culm/culm/culm2/th_messdaten/mdv6/kqv.pdf)
+
 ### Regulators
 
 [US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
