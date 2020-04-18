@@ -53,3 +53,7 @@
 ### Design ideas
 
 [Space X Helmet](https://www.thingiverse.com/thing:3471482/files)
+
+
+
+[note](https://www.federalregister.gov/documents/2020/04/14/2020-07804/approval-tests-and-standards-for-air-purifying-particulate-respirators)
