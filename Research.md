@@ -46,7 +46,7 @@
 
 [Sterile field contamination from powered air-purifying respirators (PAPRs) versus contamination from surgical masks](https://reference.medscape.com/medline/abstract/31519477)
 
-
+[Inactivation of the coronavirus that induces severe acute respiratory syndrome, SARS-CoV](https://www.sciencedirect.com/science/article/pii/S016609340400179X/pdfft?isDTMRedir=true&download=true)
 
 [Low-Cost Open Source Ventilator or PAPR (inspiration only!)](https://github.com/jcl5m1/ventilator)
 
