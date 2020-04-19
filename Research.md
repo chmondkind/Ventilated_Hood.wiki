@@ -19,7 +19,7 @@
 
 [**CDC/NIOSH/NPPTL Approved Respirator Standards**](https://www.cdc.gov/niosh/npptl/respstandards/papr.html)
 
-[**outdated?!** _CFR Title 42 Part 84_ **outdated?!**](https://ecfr.io/Title-42/pt42.1.84)
+[US Requirements: 42CFR84](https://www.govinfo.gov/content/pkg/CFR-2004-title42-vol1/xml/CFR-2004-title42-vol1-part84.xml)
 
 [German (Austria): Chapter A.3.3.2 OENORM EN 529:2006 Anhang-A](https://www.austrian-standards.at/fileadmin/user/bilder/content-ueber-normen/OENORM_EN_529_2006_Anhang-A.pdf)
 
