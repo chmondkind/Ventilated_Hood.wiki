@@ -60,8 +60,9 @@
 
 [Approval Tests and Standards for Air-Purifying Particulate Respirators]****(https://www.federalregister.gov/documents/2020/04/14/2020-07804/approval-tests-and-standards-for-air-purifying-particulate-respirators)
 
-### Constraints (EU): 
-EN143: 
-Air filters are rated for adsorbing <1 μmm particles
-EN149:
+### Notes (EU): 
+EN 143: 
+Air filters are rated for adsorbing <1 μmm particles.
+EN 143 Px class particle filters are applicable for us (P1-P3, difference is the adsorbtion capability, P3 has the highest)
+EN 149:
 FFPx masks are rated for adsorbing <0.6μmm particles
