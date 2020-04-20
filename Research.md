@@ -60,4 +60,6 @@
 
 [Approval Tests and Standards for Air-Purifying Particulate Respirators]****(https://www.federalregister.gov/documents/2020/04/14/2020-07804/approval-tests-and-standards-for-air-purifying-particulate-respirators)
 
+[German: Maintenance (Example)](http://typo3.p116282.mittwaldserver.info/lexikon/g/geblaeseunterstuetzte-filtergeraete-instandhaltung-und-pruefung/geblaeseunterstuetztes-filtergeraet-instandhaltung-und-pruefung-zusatzinformation/)
+
 Never forget users with glasses 🤓 
