@@ -27,7 +27,7 @@
 
 [ Development of a Manikin-Based Performance Evaluation Method for Loose-Fitting Powered Air-Purifying Respirators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6258086/)
 
-[User acceptance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7115316/)
+[User acceptance of reusable respirators in health care](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7115316/)
 ### Papers about PAPR use in clinical settings
 
 
