@@ -25,7 +25,9 @@
 
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
 
+[ Development of a Manikin-Based Performance Evaluation Method for Loose-Fitting Powered Air-Purifying Respirators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6258086/)
 
+[User acceptance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7115316/)
 ### Papers about PAPR use in clinical settings
 
 
