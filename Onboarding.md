@@ -1,3 +1,8 @@
+## Essential Procedures and Documents
+
+The Execution and Quality Plan describes the procedures that must be followed and general information to the project.
+The Requirements describe what the final product must fulfill.
+
 ## Tools
 
 The following applications and tools must be used by every team member:
@@ -26,7 +31,7 @@ We use GitHub as the one and only SVN for saving our documents. Local copies of 
 
 ### draw.io
 
-Currently most diagrams are created using [draw.io](draw.io).
+Currently most diagrams are created using [draw.io](draw.io). Please sign up to GitHub, then use GitHub as source and location of your files.
 
 
 
