@@ -62,4 +62,4 @@
 
 [German: Maintenance (Example)](http://typo3.p116282.mittwaldserver.info/lexikon/g/geblaeseunterstuetzte-filtergeraete-instandhaltung-und-pruefung/geblaeseunterstuetztes-filtergeraet-instandhaltung-und-pruefung-zusatzinformation/)
 
-Never forget users with glasses 🤓 
+Never forget users with glasses 🤓 AND stethoscopes!
