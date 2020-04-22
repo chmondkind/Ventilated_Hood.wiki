@@ -1,7 +1,10 @@
 ## Essential Procedures and Documents
 
 The Execution and Quality Plan describes the procedures that must be followed and general information to the project.
-The Requirements describe what the final product must fulfill.
+The Requirements describe what the final product must fulfil.
+
+Both documents are here:
+[999_Drafts](https://github.com/chmondkind/Ventilated_Hood/tree/Version-02/999_Drafts)
 
 ## Tools
 
