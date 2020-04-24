@@ -5,7 +5,8 @@
 |Lead Automation|Al|
 |Electronics Design|Khadija|
 |Micro Python|Jago|
-|Product Design|Submitted recruiter request|
+|Materials|Jago|
+|Product Design|Gerardo|
 |Filter Specialist|Submitted recruiter request|
 |Compliance USA|open|
 |Compliance Europe|open|
@@ -13,3 +14,11 @@
 |Validation Europe|open|
 |Regulatory SPOC USA|open|
 |Regulatory SPOC Europe|open|
+
+## Team Meeting Schedule
+|Meeting|When|
+|----------|---------|
+|Daily Standup|M-F 8am Central, 15:00 CET|
+|Demo, Review|TBD|
+|Retrospective|TBD - every 2 weeks|
+|Backlog Grooming|TBD|
