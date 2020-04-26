@@ -38,4 +38,7 @@ Currently most diagrams are created using [draw.io](draw.io). Please sign up to 
 
 
 
-### FIDO
+### Daily Check-in call
+We have set the time of the daily check-in at 15:00 CET (GMT-1).
+Please reserve this time slot for a short slack-call.
+Goal of this call is to discuss high-level topics.
