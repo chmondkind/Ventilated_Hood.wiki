@@ -21,6 +21,12 @@
 
 [US Requirements: 42CFR84](https://www.govinfo.gov/content/pkg/CFR-2004-title42-vol1/xml/CFR-2004-title42-vol1-part84.xml)
 
+[ISO](https://www.iso.org/covid19)
+
+[BSI (British Standards -> EN)](https://www.bsigroup.com/en-GB/topics/novel-coronavirus-covid-19/medical-devices-ppe/)
+
+[CEN/CENELEC](https://www.cencenelec.eu/News/Press_Releases/Pages/PR-2020-003.aspx)
+
 [German (Austria): Chapter A.3.3.2 OENORM EN 529:2006 Anhang-A](https://www.austrian-standards.at/fileadmin/user/bilder/content-ueber-normen/OENORM_EN_529_2006_Anhang-A.pdf)
 
 [US NIH: The Use and Effectiveness of Powered Air Purifying Respirators in Health Care](https://www.ncbi.nlm.nih.gov/books/NBK294215/toc/?report=reader)
