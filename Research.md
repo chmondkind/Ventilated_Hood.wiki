@@ -25,6 +25,8 @@
 
 [ISO](https://www.iso.org/covid19)
 
+[ISO‘s list of organisations sharing standards](https://www.iso.org/covid19-members)
+
 [BSI (British Standards -> EN)](https://www.bsigroup.com/en-GB/topics/novel-coronavirus-covid-19/medical-devices-ppe/)
 
 [CEN/CENELEC](https://www.cencenelec.eu/News/Press_Releases/Pages/PR-2020-003.aspx)
