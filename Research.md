@@ -21,6 +21,8 @@
 
 [US Requirements: 42CFR84](https://www.govinfo.gov/content/pkg/CFR-2004-title42-vol1/xml/CFR-2004-title42-vol1-part84.xml)
 
+[CDC - Cleaning PAPR‘s](https://www.cdc.gov/coronavirus/2019-ncov/hcp/ppe-strategy/powered-air-purifying-respirators-strategy.html)
+
 [ISO](https://www.iso.org/covid19)
 
 [BSI (British Standards -> EN)](https://www.bsigroup.com/en-GB/topics/novel-coronavirus-covid-19/medical-devices-ppe/)
