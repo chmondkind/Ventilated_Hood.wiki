@@ -6,6 +6,8 @@
 
 [German: Kalibrieren/Qualifizieren/Validieren](http://www.carl-engler-schule.de/culm/culm/culm2/th_messdaten/mdv6/kqv.pdf)
 
+[ISO 7000 / IEC 60417 Graphical symbols for use on equipment](https://www.iso.org/obp/ui/#iso:pub:PUB400008:en)
+
 ### Regulators
 
 [US CDC‘s call to urgently find additional PPE solutions next to face masks](https://www.cdc.gov/coronavirus/2019-ncov/hcp/infection-control-recommendations.html)
