@@ -1,7 +1,7 @@
 |Role/Seat|Who|
 |----------|---------|
 |Project Lead |Ralph|
-|Project PMO and agile pm|Jim|
+|Project PMO and agile pm|Demetria|
 |Lead Automation|Al|
 |Electronics Design|Khadija|
 |Micro Python|Jago|
